@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<title>Thermal conductivity of each run by two methods, compared with handbook values</title>
+<rect width="900" height="400" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Thermal conductivity, run by run, by two methods</text>
+<text x="24.0" y="52.0" font-size="13" fill="#666666" text-anchor="start">Numbers beside the orange dots are the heater setting (%). Log scale.</text>
+<circle cx="30.0" cy="74.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>A: all heater power assumed to cross the sample</title></circle>
+<text x="42.0" y="78.0" font-size="12" fill="#191919" text-anchor="start">A: all heater power assumed to cross the sample</text>
+<circle cx="360.0" cy="74.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>B: heat flow read from the hot and cold bodies, scaled so that brass Ø 25 = 110</title></circle>
+<text x="372.0" y="78.0" font-size="12" fill="#191919" text-anchor="start">B: heat flow read from the hot and cold bodies, scaled so that brass Ø 25 = 110</text>
+<line x1="176.0" y1="96" x2="176.0" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="176.0" y="358.0" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<line x1="324.2" y1="96" x2="324.2" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="324.2" y="358.0" font-size="12" fill="#666666" text-anchor="middle">20</text>
+<line x1="520.0" y1="96" x2="520.0" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="520.0" y="358.0" font-size="12" fill="#666666" text-anchor="middle">50</text>
+<line x1="668.2" y1="96" x2="668.2" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="668.2" y="358.0" font-size="12" fill="#666666" text-anchor="middle">100</text>
+<line x1="816.3" y1="96" x2="816.3" y2="338" stroke="#e7e7e7" stroke-width="1"/>
+<text x="816.3" y="358.0" font-size="12" fill="#666666" text-anchor="middle">200</text>
+<line x1="176" y1="338" x2="864" y2="338" stroke="#c2c2c2" stroke-width="1"/>
+<text x="520.0" y="386.0" font-size="13" fill="#666666" text-anchor="middle">Thermal conductivity λ (W/m·K)</text>
+<text x="24.0" y="140.3" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Brass, Ø 25 mm</text>
+<rect x="687.5" y="120.3" width="2" height="42" fill="#9a9a9a"><title>Handbook, cartridge brass at 300 K: 110 W/m·K</title></rect>
+<text x="682.5" y="166.3" font-size="11" fill="#666666" text-anchor="end">handbook 110</text>
+<circle cx="695.2" cy="126.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 25 mm, 30 %, method A: 113.5 W/m·K</title></circle>
+<text x="695.2" y="115.3" font-size="11" fill="#666666" text-anchor="middle">30</text>
+<circle cx="683.3" cy="146.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 25 mm, 30 %, method B: 107.4 W/m·K</title></circle>
+<circle cx="713.4" cy="126.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 25 mm, 70 %, method A: 123.6 W/m·K</title></circle>
+<text x="713.4" y="115.3" font-size="11" fill="#666666" text-anchor="middle">70</text>
+<circle cx="688.7" cy="146.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 25 mm, 70 %, method B: 110.1 W/m·K</title></circle>
+<circle cx="752.7" cy="126.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 25 mm, 100 %, method A: 148.5 W/m·K</title></circle>
+<text x="752.7" y="115.3" font-size="11" fill="#666666" text-anchor="middle">100</text>
+<circle cx="693.4" cy="146.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 25 mm, 100 %, method B: 112.6 W/m·K</title></circle>
+<line x1="24" y1="176.7" x2="864" y2="176.7" stroke="#e7e7e7" stroke-width="1"/>
+<text x="24.0" y="221.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Stainless steel, Ø 25 mm</text>
+<rect x="261.2" y="191.0" width="23.1" height="52" fill="#dcdcdc"><title>Handbook, AISI 304: 14.9 W/m·K at 300 K, 16.6 at 400 K</title></rect>
+<text x="255.2" y="247.0" font-size="11" fill="#666666" text-anchor="end">handbook 15-17</text>
+<circle cx="329.9" cy="207.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Stainless steel, Ø 25 mm, 30 %, method A: 20.5 W/m·K</title></circle>
+<text x="329.9" y="196.0" font-size="11" fill="#666666" text-anchor="middle">30</text>
+<circle cx="297.4" cy="227.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Stainless steel, Ø 25 mm, 30 %, method B: 17.6 W/m·K</title></circle>
+<circle cx="451.2" cy="207.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Stainless steel, Ø 25 mm, 70 %, method A: 36.2 W/m·K</title></circle>
+<text x="451.2" y="196.0" font-size="11" fill="#666666" text-anchor="middle">70</text>
+<circle cx="291.9" cy="227.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Stainless steel, Ø 25 mm, 70 %, method B: 17.2 W/m·K</title></circle>
+<circle cx="400.1" cy="207.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Stainless steel, Ø 25 mm, 100 %, method A: 28.5 W/m·K</title></circle>
+<text x="400.1" y="196.0" font-size="11" fill="#666666" text-anchor="middle">100</text>
+<circle cx="277.6" cy="227.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Stainless steel, Ø 25 mm, 100 %, method B: 16.1 W/m·K</title></circle>
+<line x1="24" y1="257.3" x2="864" y2="257.3" stroke="#e7e7e7" stroke-width="1"/>
+<text x="24.0" y="301.7" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Brass, Ø 15 mm</text>
+<rect x="687.5" y="281.7" width="2" height="42" fill="#9a9a9a"><title>Handbook, cartridge brass at 300 K: 110 W/m·K</title></rect>
+<text x="682.5" y="327.7" font-size="11" fill="#666666" text-anchor="end">handbook 110</text>
+<circle cx="715.1" cy="287.7" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 15 mm, 70 %, method A: 124.6 W/m·K</title></circle>
+<text x="715.1" y="276.7" font-size="11" fill="#666666" text-anchor="middle">70</text>
+<circle cx="727.9" cy="307.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 15 mm, 70 %, method B: 132.2 W/m·K</title></circle>
+<circle cx="778.0" cy="287.7" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 15 mm, 100 %, method A: 167.2 W/m·K</title></circle>
+<text x="778.0" y="276.7" font-size="11" fill="#666666" text-anchor="middle">100</text>
+<circle cx="731.0" cy="307.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Brass, Ø 15 mm, 100 %, method B: 134.2 W/m·K</title></circle>
+</svg>

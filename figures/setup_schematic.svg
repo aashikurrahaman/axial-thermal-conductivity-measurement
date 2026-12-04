@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+  <title>Axial conduction stack, simplified: heated body, 30 mm sample, water-cooled body, nine temperature probes</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#257de0"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f47230"/>
+    </marker>
+  </defs>
+  <rect width="900" height="420" fill="#ffffff"/>
+  <text x="30" y="32" font-size="16" font-weight="600" fill="#191919">Axial conduction stack (simplified, not to scale)</text>
+  <text x="30" y="54" font-size="13" fill="#666666">My own drawing of the bench as we used it. Heat flows from left to right through three pieces in series.</text>
+
+  <!-- sample probe numbers -->
+  <rect x="610" y="262" width="262" height="80" rx="6" fill="#f9f9f9" stroke="#e7e7e7"/>
+  <text x="622" y="281" fill="#191919" font-weight="600">Sample probes s1, s2, s3 are</text>
+  <text x="622" y="298" fill="#666666">T10, T11, T12 in brass Ø 25 mm</text>
+  <text x="622" y="314" fill="#666666">T4, T5, T6 in stainless Ø 25 mm</text>
+  <text x="622" y="330" fill="#666666">T7, T8, T9 in brass Ø 15 mm</text>
+
+  <!-- insulation sleeve -->
+  <rect x="30" y="160" width="785" height="84" rx="8" fill="#f1f1f1" stroke="#c2c2c2"/>
+  <text x="38" y="257" fill="#666666">PTFE sleeve, plus silicone putty around the joints</text>
+
+  <!-- hot body with heater -->
+  <rect x="38" y="170" width="329.5" height="64" fill="#fde3d6" stroke="#d9772b"/>
+  <rect x="48" y="192" width="150" height="20" rx="3" fill="#f47230"/>
+  <text x="123" y="206" fill="#ffffff" text-anchor="middle" font-size="11">heater cartridge</text>
+  <text x="285" y="226" fill="#7a3a12" text-anchor="middle">hot body</text>
+
+  <!-- sample -->
+  <rect x="367.5" y="170" width="165" height="64" fill="#f3e7c3" stroke="#b59a4a"/>
+  <rect x="367.5" y="183" width="165" height="38" fill="none" stroke="#b59a4a" stroke-dasharray="4 3"/>
+  <text x="450" y="180" fill="#5c4a14" text-anchor="middle" font-size="11">sample, 30 mm</text>
+  <text x="450" y="200" fill="#5c4a14" text-anchor="middle" font-size="11">Ø 25 mm</text>
+  <text x="450" y="214" fill="#5c4a14" text-anchor="middle" font-size="11">(dashed: Ø 15 mm)</text>
+
+  <!-- cold body -->
+  <rect x="532.5" y="170" width="275" height="64" fill="#dbe9fb" stroke="#257de0"/>
+  <text x="615" y="226" fill="#123f73" text-anchor="middle">cold body</text>
+  <line x1="725" y1="170" x2="725" y2="140" stroke="#257de0" stroke-width="5"/>
+  <line x1="775" y1="170" x2="775" y2="140" stroke="#257de0" stroke-width="5"/>
+  <line x1="725" y1="86" x2="725" y2="130" stroke="#257de0" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="775" y1="132" x2="775" y2="88" stroke="#257de0" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="750" y="152" fill="#123f73" text-anchor="middle" font-size="11">water</text>
+  <text x="714" y="98" fill="#666666" text-anchor="end">in</text>
+  <text x="786" y="98" fill="#666666">out</text>
+
+  <!-- contact faces -->
+  <line x1="367.5" y1="166" x2="367.5" y2="238" stroke="#333" stroke-width="2.5"/>
+  <line x1="532.5" y1="166" x2="532.5" y2="238" stroke="#333" stroke-width="2.5"/>
+  <path d="M367.5,240 L420,282" fill="none" stroke="#9a9a9a"/>
+  <path d="M532.5,240 L480,282" fill="none" stroke="#9a9a9a"/>
+  <text x="450" y="296" fill="#666666" text-anchor="middle">conductive paste at both contacts</text>
+
+  <!-- clamp -->
+  <line x1="880" y1="202" x2="822" y2="202" stroke="#555" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="852" y="190" fill="#666666" text-anchor="middle">clamp</text>
+
+  <!-- probes -->
+  <g stroke="#555" stroke-width="2">
+    <line x1="230" y1="170" x2="230" y2="146"/><line x1="285" y1="170" x2="285" y2="146"/><line x1="340" y1="170" x2="340" y2="146"/>
+    <line x1="395" y1="170" x2="395" y2="146"/><line x1="450" y1="170" x2="450" y2="146"/><line x1="505" y1="170" x2="505" y2="146"/>
+    <line x1="560" y1="170" x2="560" y2="146"/><line x1="615" y1="170" x2="615" y2="146"/><line x1="670" y1="170" x2="670" y2="146"/>
+  </g>
+  <g fill="#191919" text-anchor="middle" font-size="12">
+    <text x="230" y="140">T1</text><text x="285" y="140">T2</text><text x="340" y="140">T3</text>
+    <text x="395" y="140">s1</text><text x="450" y="140">s2</text><text x="505" y="140">s3</text>
+    <text x="560" y="140">T13</text><text x="615" y="140">T14</text><text x="670" y="140">T15</text>
+  </g>
+
+  <!-- heat flow and losses -->
+  <line x1="175" y1="318" x2="585" y2="318" stroke="#f47230" stroke-width="2.5" marker-end="url(#arrowOrange)"/>
+  <text x="380" y="338" fill="#191919" text-anchor="middle">heat flow Φ: the same in all three pieces if nothing leaks out</text>
+  <g stroke="#9a9a9a" stroke-width="1.5" fill="none">
+    <path d="M160,158 q-5,-8 0,-14 q5,-6 0,-14" marker-end="url(#arrow)"/>
+  </g>
+  <text x="148" y="140" fill="#666666" font-size="11" text-anchor="end">some heat leaks out</text>
+
+  <!-- position axis -->
+  <line x1="175" y1="368" x2="725" y2="368" stroke="#c2c2c2"/>
+  <g stroke="#c2c2c2">
+    <line x1="175" y1="368" x2="175" y2="374"/><line x1="230" y1="368" x2="230" y2="374"/><line x1="285" y1="368" x2="285" y2="374"/>
+    <line x1="340" y1="368" x2="340" y2="374"/><line x1="395" y1="368" x2="395" y2="374"/><line x1="450" y1="368" x2="450" y2="374"/>
+    <line x1="505" y1="368" x2="505" y2="374"/><line x1="560" y1="368" x2="560" y2="374"/><line x1="615" y1="368" x2="615" y2="374"/>
+    <line x1="670" y1="368" x2="670" y2="374"/><line x1="725" y1="368" x2="725" y2="374"/>
+  </g>
+  <g fill="#666666" text-anchor="middle">
+    <text x="175" y="389">0</text><text x="230" y="389">10</text><text x="285" y="389">20</text><text x="340" y="389">30</text>
+    <text x="395" y="389">40</text><text x="450" y="389">50</text><text x="505" y="389">60</text><text x="560" y="389">70</text>
+    <text x="615" y="389">80</text><text x="670" y="389">90</text><text x="725" y="389">100</text>
+  </g>
+  <text x="450" y="410" fill="#666666" text-anchor="middle">probe position x (mm): nine probes, 10 mm apart</text>
+  <text x="30" y="372" fill="#666666">Heater power:</text>
+  <text x="30" y="389" fill="#666666">setting × 39 W</text>
+</svg>

@@ -1,0 +1,73 @@
+run,sample,diameter_mm,power_setting_pct,probe,section,position_m,temperature_C
+brass_d25_30,brass,25,30,T1,hot,0.01,43.6
+brass_d25_30,brass,25,30,T2,hot,0.02,41.5
+brass_d25_30,brass,25,30,T3,hot,0.03,39.8
+brass_d25_30,brass,25,30,T10,sample,0.04,37.7
+brass_d25_30,brass,25,30,T11,sample,0.05,35.0
+brass_d25_30,brass,25,30,T12,sample,0.06,33.5
+brass_d25_30,brass,25,30,T13,cold,0.07,31.5
+brass_d25_30,brass,25,30,T14,cold,0.08,29.7
+brass_d25_30,brass,25,30,T15,cold,0.09,27.7
+brass_d25_70,brass,25,70,T1,hot,0.01,72.6
+brass_d25_70,brass,25,70,T2,hot,0.02,68.1
+brass_d25_70,brass,25,70,T3,hot,0.03,64.0
+brass_d25_70,brass,25,70,T10,sample,0.04,58.4
+brass_d25_70,brass,25,70,T11,sample,0.05,52.6
+brass_d25_70,brass,25,70,T12,sample,0.06,49.4
+brass_d25_70,brass,25,70,T13,cold,0.07,45.1
+brass_d25_70,brass,25,70,T14,cold,0.08,41.0
+brass_d25_70,brass,25,70,T15,cold,0.09,37.0
+brass_d25_100,brass,25,100,T1,hot,0.01,83.7
+brass_d25_100,brass,25,100,T2,hot,0.02,78.3
+brass_d25_100,brass,25,100,T3,hot,0.03,73.1
+brass_d25_100,brass,25,100,T10,sample,0.04,66.0
+brass_d25_100,brass,25,100,T11,sample,0.05,59.2
+brass_d25_100,brass,25,100,T12,sample,0.06,55.3
+brass_d25_100,brass,25,100,T13,cold,0.07,50.2
+brass_d25_100,brass,25,100,T14,cold,0.08,45.1
+brass_d25_100,brass,25,100,T15,cold,0.09,40.5
+stainless_d25_30,stainless steel,25,30,T1,hot,0.01,71.1
+stainless_d25_30,stainless steel,25,30,T2,hot,0.02,69.0
+stainless_d25_30,stainless steel,25,30,T3,hot,0.03,67.2
+stainless_d25_30,stainless steel,25,30,T4,sample,0.04,57.6
+stainless_d25_30,stainless steel,25,30,T5,sample,0.05,45.4
+stainless_d25_30,stainless steel,25,30,T6,sample,0.06,34.4
+stainless_d25_30,stainless steel,25,30,T13,cold,0.07,29.1
+stainless_d25_30,stainless steel,25,30,T14,cold,0.08,27.8
+stainless_d25_30,stainless steel,25,30,T15,cold,0.09,26.1
+stainless_d25_70,stainless steel,25,70,T1,hot,0.01,86.9
+stainless_d25_70,stainless steel,25,70,T2,hot,0.02,84.1
+stainless_d25_70,stainless steel,25,70,T3,hot,0.03,81.7
+stainless_d25_70,stainless steel,25,70,T4,sample,0.04,69.0
+stainless_d25_70,stainless steel,25,70,T5,sample,0.05,62.7
+stainless_d25_70,stainless steel,25,70,T6,sample,0.06,38.3
+stainless_d25_70,stainless steel,25,70,T13,cold,0.07,31.4
+stainless_d25_70,stainless steel,25,70,T14,cold,0.08,29.7
+stainless_d25_70,stainless steel,25,70,T15,cold,0.09,27.7
+stainless_d25_100,stainless steel,25,100,T1,hot,0.01,140.2
+stainless_d25_100,stainless steel,25,100,T2,hot,0.02,136.1
+stainless_d25_100,stainless steel,25,100,T3,hot,0.03,132.3
+stainless_d25_100,stainless steel,25,100,T4,sample,0.04,112.1
+stainless_d25_100,stainless steel,25,100,T5,sample,0.05,82.7
+stainless_d25_100,stainless steel,25,100,T6,sample,0.06,56.4
+stainless_d25_100,stainless steel,25,100,T13,cold,0.07,42.8
+stainless_d25_100,stainless steel,25,100,T14,cold,0.08,39.3
+stainless_d25_100,stainless steel,25,100,T15,cold,0.09,35.6
+brass_d15_70,brass,15,70,T1,hot,0.01,109.8
+brass_d15_70,brass,15,70,T2,hot,0.02,104.7
+brass_d15_70,brass,15,70,T3,hot,0.03,99.8
+brass_d15_70,brass,15,70,T7,sample,0.04,85.4
+brass_d15_70,brass,15,70,T8,sample,0.05,68.6
+brass_d15_70,brass,15,70,T9,sample,0.06,60.6
+brass_d15_70,brass,15,70,T13,cold,0.07,49.8
+brass_d15_70,brass,15,70,T14,cold,0.08,44.7
+brass_d15_70,brass,15,70,T15,cold,0.09,39.9
+brass_d15_100,brass,15,100,T1,hot,0.01,116.2
+brass_d15_100,brass,15,100,T2,hot,0.02,110.4
+brass_d15_100,brass,15,100,T3,hot,0.03,105.1
+brass_d15_100,brass,15,100,T7,sample,0.04,89.8
+brass_d15_100,brass,15,100,T8,sample,0.05,72.2
+brass_d15_100,brass,15,100,T9,sample,0.06,63.4
+brass_d15_100,brass,15,100,T13,cold,0.07,51.6
+brass_d15_100,brass,15,100,T14,cold,0.08,46.0
+brass_d15_100,brass,15,100,T15,cold,0.09,41.2
