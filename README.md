@@ -68,7 +68,7 @@ To know the heater power, we read the panel meters at 100 %: **U = 200 V and I =
 
 In steady state, with no heat escaping sideways, the same heat flow Φ crosses every slice of the stack, and Fourier's law links it to the temperature slope:
 
-$$\Phi = -\lambda\, A\, \frac{dT}{dx} \quad\Longrightarrow\quad \lambda = \frac{\Phi}{A\,\lvert dT/dx\rvert}$$
+$$\Phi = -\lambda\thinspace A\thinspace \frac{dT}{dx} \quad\Longrightarrow\quad \lambda = \frac{\Phi}{A\thinspace \lvert dT/dx\rvert}$$
 
 The slope inside the sample comes from a least-squares line through its three probes. With equal 10 mm spacing, that is simply $(T_{s3}-T_{s1})/20\ \text{mm}$. The only open question is where Φ comes from:
 
@@ -77,7 +77,7 @@ The slope inside the sample comes from a least-squares line through its three pr
 | **Method A: heater power** (our report) | $\Phi = \text{setting}\times U I$ | Every watt of the heater crosses the sample: no losses, and the rig has fully settled |
 | **Method B: heat-flux meters** (my re-analysis) | $\lambda_s A_s \lvert g_s\rvert = \lambda_b A_b \lvert g_b\rvert$, where $g_b$ is the mean of the hot-body and cold-body slopes | The heat flowing right next to the sample equals the heat flowing through it |
 
-Method B gives each sample's conductivity relative to the bodies: $\lambda_s/\lambda_b = (A_b/A_s)\,\lvert g_b\rvert/\lvert g_s\rvert$, taking the bodies as 25 mm in diameter. Comparing two samples cancels the unknown body material altogether. To turn the ratios into W/m·K you need one material of known conductivity. Standard comparative test methods such as ASTM E1225 work the same way, with reference bars of known λ. Here I used the brass Ø 25 mm sample and anchored it at 110 W/m·K, the handbook value for cartridge brass at room temperature (Incropera, Table A.1).
+Method B gives each sample's conductivity relative to the bodies: $\lambda_s/\lambda_b = (A_b/A_s)\thinspace \lvert g_b\rvert/\lvert g_s\rvert$, taking the bodies as 25 mm in diameter. Comparing two samples cancels the unknown body material altogether. To turn the ratios into W/m·K you need one material of known conductivity. Standard comparative test methods such as ASTM E1225 work the same way, with reference bars of known λ. Here I used the brass Ø 25 mm sample and anchored it at 110 W/m·K, the handbook value for cartridge brass at room temperature (Incropera, Table A.1).
 
 ## Raw readings
 
