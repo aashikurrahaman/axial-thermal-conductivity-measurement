@@ -4,7 +4,7 @@
 
 How do you measure how well a metal conducts heat? In principle it is simple: push a known amount of heat through a bar, measure how fast the temperature falls along it, and apply Fourier's law. In practice the hard part is knowing **how much heat really goes through the bar**. We clamped three cylindrical samples (brass Ø 25 mm, stainless steel Ø 25 mm, brass Ø 15 mm) between a heated body and a water-cooled body, and read nine thermocouples along the stack at two or three heater settings. That gave 8 runs and 72 temperatures.
 
-This page is my own write-up of our group lab. All the numbers can be regenerated from the raw readings with a short Python script ([`analysis/analyse.py`](analysis/analyse.py)). Where I went beyond the report we handed in, I say so.
+This page is my own write-up of our group lab. The raw readings and the computed results are in [`data/`](data/). Where I went beyond the report we handed in, I say so.
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@ This page is my own write-up of our group lab. All the numbers can be regenerate
 | **Supervisor** | Jérémy Basley |
 | **Measurements** | 29 September 2026 (date on the acquisition PC); technical note handed in on 9 October 2026 |
 | **Deliverables** | Technical note and a reverse-lecture presentation |
-| **Tools** | DIDATEC PCT 010 conduction bench and its acquisition software, Excel, Python |
+| **Tools** | DIDATEC PCT 010 conduction bench and its acquisition software, Excel |
 
 ## In short
 
@@ -95,7 +95,7 @@ All temperatures in °C. Positions run from the hot end (x = 10 mm) to the cold 
 | T14 | 80 | 29.7 | 41.0 | 45.1 | 27.8 | 29.7 | 39.3 | 44.7 | 46.0 |
 | T15 | 90 | 27.7 | 37.0 | 40.5 | 26.1 | 27.7 | 35.6 | 39.9 | 41.2 |
 
-¹ Typed as 62.7 in our log; the screen showed 52.7 (see [Checking the log against the photos](#checking-the-log-against-the-photos)). The CSV keeps the logged value, and the script applies the correction openly.
+¹ Typed as 62.7 in our log; the screen showed 52.7 (see [Checking the log against the photos](#checking-the-log-against-the-photos)). The CSV keeps the logged value; the correction is applied openly in `data/results.csv`.
 
 The full set, one row per probe, is in [`data/temperatures_logged.csv`](data/temperatures_logged.csv).
 
@@ -219,22 +219,15 @@ These are my own estimates. The bench documentation we had gave no sensor specif
 - **Record room temperature and cooling-water flow.** They control the losses and the cold-side temperature.
 - **Keep photographing the screen.** It caught a typo, and it settled the timing questions.
 
-## Reproduce the numbers
+## Files
 
-Python 3 (standard library only):
-
-```
-python analysis/analyse.py
-```
-
-The script reads [`data/temperatures_logged.csv`](data/temperatures_logged.csv), applies the one documented correction, and prints the slopes and conductivities for both methods, along with the check on the first power level. It writes [`data/results.csv`](data/results.csv) and redraws [`figures/temperature_profiles.svg`](figures/temperature_profiles.svg) and [`figures/conductivity_by_method.svg`](figures/conductivity_by_method.svg). If you open the SVG files directly in a browser, hovering over a point shows its value.
+[`data/temperatures_logged.csv`](data/temperatures_logged.csv) holds the readings as logged; [`data/results.csv`](data/results.csv) holds the slopes and conductivities for both methods, with the one documented correction applied. If you open the SVG files directly in a browser, hovering over a point shows its value.
 
 ```
 ├── README.md
-├── analysis/analyse.py            the whole analysis, standard library only
 ├── data/
 │   ├── temperatures_logged.csv    72 readings as logged (one row per probe and run)
-│   └── results.csv                slopes and conductivities per run, written by the script
+│   └── results.csv                slopes and conductivities per run
 ├── figures/
 │   ├── setup_schematic.svg        my drawing of the stack
 │   ├── temperature_profiles.svg
@@ -251,4 +244,4 @@ The script reads [`data/temperatures_logged.csv`](data/temperatures_logged.csv),
 
 ---
 
-*Measurements and the original technical note: Nirav Prajapati, Ashikur Rahaman, Dhiman Chandra Sarker and Hamza Bassou, supervised by Jérémy Basley. Photos: taken by our group during the session. This write-up, the Python re-analysis, the schematic and the charts: Ashikur Rahaman.*
+*Measurements and the original technical note: Nirav Prajapati, Ashikur Rahaman, Dhiman Chandra Sarker and Hamza Bassou, supervised by Jérémy Basley. Photos: taken by our group during the session. This write-up, the re-analysis, the schematic and the charts: Ashikur Rahaman.*
