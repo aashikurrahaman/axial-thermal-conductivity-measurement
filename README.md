@@ -14,7 +14,7 @@ This page is my own write-up of our group lab. The raw readings and the computed
 | **Deliverables** | Technical note and a reverse-lecture presentation |
 | **Tools** | DIDATEC PCT 010 conduction bench and its acquisition software, Excel |
 
-## Abstract
+## Summary
 
 We measured temperature profiles along an axial stack holding a brass or a stainless-steel sample, at several heater powers. The profiles behave as they should: the temperature falls along the stack and the slope grows with power, stainless shows a steep drop inside the sample and brass hardly any, and the thinner brass sample drops more steeply than the thick one.
 
@@ -24,11 +24,11 @@ Method B, a re-analysis, uses the hot and cold bodies as built-in heat-flux mete
 
 Comparing the log with photos of the acquisition screen turned up one typing slip (stainless at 70 %, probe T5: 62.7 °C typed for 52.7 °C). It changes no conductivity value, but it had put a false kink in the plotted profile.
 
-## Motivation
+## Objectives
 
 Thermal conductivity decides how fast heat can be pulled out of a battery cell, a power-electronics module or a motor winding. It also decides how well a housing or a wall keeps heat in. Handbook values are a starting point. Real parts are made of specific alloys, joined through imperfect contacts and surrounded by things that leak heat. This lab is a small version of that problem. The physics fits in one line, and the difficulty lies in the experiment: losses, contact resistance, and knowing when the rig has settled.
 
-## The bench
+## Experimental Equipment and Method
 
 ![The DIDATEC PCT 010 bench in the INSA lab](photos/bench_overview.jpg)
 
@@ -53,7 +53,7 @@ Thermal conductivity decides how fast heat can be pulled out of a battery cell, 
 
 The hot body always carries T1–T3 and the cold body T13–T15. The exact alloys of the samples were not given to us.
 
-### Procedure
+### Experimental Method
 
 1. Opened the cooling water and checked that it was circulating. Switched the bench to axial mode and started the acquisition software.
 2. Checked for conductive paste on both contact faces, placed the brass Ø 25 mm sample between the hot and cold bodies, and clamped it.
@@ -67,7 +67,7 @@ To know the heater power, we read the panel meters at 100 %: **U = 200 V and I =
 
 *Figure 4. The acquisition software during the brass Ø 25 mm run at 70 %, as photographed by our group. The plot shows the nine active probes from the hot side (1–3, red) through the sample (4–6, yellow) to the cold side (7–9, blue). The column on the right lists all fifteen channels. The ones not in the stack (here T4–T9) belong to the samples waiting on the bench.*
 
-## The physics in a few lines
+## Theoretical Background
 
 In steady state, with no heat escaping sideways, the same heat flow Φ crosses every slice of the stack, and Fourier's law links it to the temperature slope:
 
@@ -82,7 +82,7 @@ The slope inside the sample comes from a least-squares line through its three pr
 
 Method B gives each sample's conductivity relative to the bodies: $\lambda_s/\lambda_b = (A_b/A_s)\thinspace \lvert g_b\rvert/\lvert g_s\rvert$, taking the bodies as 25 mm in diameter. Comparing two samples cancels the unknown body material altogether. To turn the ratios into W/m·K you need one material of known conductivity. Standard comparative test methods such as ASTM E1225 work the same way, with reference bars of known λ. Here I used the brass Ø 25 mm sample and anchored it at 110 W/m·K, the handbook value for cartridge brass at room temperature (Incropera, Table A.1).
 
-## Measured data
+## Experimental Results
 
 All temperatures in °C. Positions run from the hot end (x = 10 mm) to the cold end (x = 90 mm). s1–s3 are the sample's own probes (see the table above).
 
@@ -102,13 +102,13 @@ All temperatures in °C. Positions run from the hot end (x = 10 mm) to the cold 
 
 The full set, one row per probe, is in [`data/temperatures_logged.csv`](data/temperatures_logged.csv).
 
-## Results
+## Estimation of Thermal Conductivity
 
 ![Temperature profiles for the three samples](figures/temperature_profiles.svg)
 
 *Figure 5. Temperature along the stack for every run, all on the same temperature scale. For brass Ø 25 mm the line runs almost straight through all three pieces, because the sample conducts about as well as the bodies around it. Stainless steel shows a cliff inside the sample: it conducts about seven times worse than the bodies, so it needs a far steeper slope to carry the heat. The brass Ø 15 mm sample is steeper than the Ø 25 mm one because the same heat has to squeeze through 2.8 times less cross-section. The grey cross is the stainless 70 % value as it was typed in our log; the line uses the value on the screen.*
 
-### Temperature slopes
+### Temperature Profiles and Axial Temperature Gradient
 
 The first three columns are least-squares slopes over three probes, in K/m. "Cold vs hot body" shows how much weaker the slope is in the cold body than in the hot body. That is a direct sign of heat escaping between the two.
 
@@ -150,7 +150,7 @@ The handbook range for stainless is interpolated between 14.9 W/m·K at 300 K an
 
 *Figure 6. Each dot is one run. The orange dots (method A) scatter widely and sit to the right of the handbook marks, which means too high. The blue dots (method B) cluster tightly. For brass Ø 25 mm they sit at 110 by construction, since that is the anchor. The real test is the stainless row, where method B lands just above the handbook band and method A lies far to its right.*
 
-## Discussion
+## Discussion of Experimental Behaviour and Limitations
 
 1. **Method A overestimates, and more so as the rig gets hotter.** The heater body loses heat to the room through the sleeve and the frame before that heat reaches the sample. For brass Ø 25 mm, the coolest run gives 113.5 W/m·K, close to the handbook. The same sample then climbs to 148.5 W/m·K at 100 %. The bodies tell the same story: the share of the heater power that reaches the stack falls to 0.94 and then 0.80 of its first-level value as the setting goes up.
 2. **Stainless steel suffers most.** It conducts six to seven times worse than brass. For the same power the hot body therefore runs much hotter (71–140 °C against 44–84 °C with brass), loses more heat, and takes longer to settle. The 70 % stainless reading looks unsettled. At 30 %, 70 % and 100 %, its hot side sat about 46, 61 and 115 K above room temperature. A settled rig would show rises roughly in proportion to the power (1 : 2.3 : 3.3). The 70 % run, at 1 : 1.3, is the odd one out, and it also gives the worst method A value, 36.2 W/m·K.
@@ -214,7 +214,7 @@ These are my own estimates. The bench documentation we had gave no sensor specif
 - **Steady state.** We waited a fixed 5–10 minutes rather than watching for the readings to stop moving. For stainless and for the Ø 15 mm sample, that was probably not always enough.
 - **Reference value.** Method B needs one known conductivity. If our brass is not 110 W/m·K, every method B value in W/m·K scales with it. The ratios do not.
 
-## Data files
+## Files
 
 [`data/temperatures_logged.csv`](data/temperatures_logged.csv) holds the readings as logged; [`data/results.csv`](data/results.csv) holds the slopes and conductivities for both methods, with the one documented correction applied. If you open the SVG files directly in a browser, hovering over a point shows its value.
 
