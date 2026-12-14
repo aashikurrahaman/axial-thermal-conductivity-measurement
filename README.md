@@ -211,14 +211,6 @@ These are my own estimates. The bench documentation we had gave no sensor specif
 - **Steady state.** We waited a fixed 5–10 minutes rather than watching for the readings to stop moving. For stainless and for the Ø 15 mm sample, that was probably not always enough.
 - **Reference value.** Method B needs one known conductivity. If our brass is not 110 W/m·K, every method B value in W/m·K scales with it. The ratios do not.
 
-## If I ran it again
-
-- **Wait for a steady reading, not a fixed time.** For example, wait until no probe drifts by more than 0.1 K per minute, and write down the time of every reading.
-- **Run a zero-heat check first.** With the heater off and everything at room temperature, any differences between probes are their offsets, and they can be subtracted.
-- **Include a reference sample of known conductivity.** That turns method B into a proper comparative measurement.
-- **Record room temperature and cooling-water flow.** They control the losses and the cold-side temperature.
-- **Keep photographing the screen.** It caught a typo, and it settled the timing questions.
-
 ## Files
 
 [`data/temperatures_logged.csv`](data/temperatures_logged.csv) holds the readings as logged; [`data/results.csv`](data/results.csv) holds the slopes and conductivities for both methods, with the one documented correction applied. If you open the SVG files directly in a browser, hovering over a point shows its value.
