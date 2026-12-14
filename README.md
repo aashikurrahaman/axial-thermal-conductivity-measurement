@@ -4,7 +4,7 @@
 
 How do you measure how well a metal conducts heat? In principle it is simple: push a known amount of heat through a bar, measure how fast the temperature falls along it, and apply Fourier's law. In practice the hard part is knowing **how much heat really goes through the bar**. We clamped three cylindrical samples (brass Ø 25 mm, stainless steel Ø 25 mm, brass Ø 15 mm) between a heated body and a water-cooled body, and read nine thermocouples along the stack at two or three heater settings. That gave 8 runs and 72 temperatures.
 
-This page is my own write-up of our group lab. The raw readings and the computed results are in [`data/`](data/). Where I went beyond the report we handed in, I say so.
+This page is my own write-up of our group lab. Where I went beyond the report we handed in, I say so.
 
 | | |
 |---|---|
@@ -98,9 +98,7 @@ All temperatures in °C. Positions run from the hot end (x = 10 mm) to the cold 
 | T14 | 80 | 29.7 | 41.0 | 45.1 | 27.8 | 29.7 | 39.3 | 44.7 | 46.0 |
 | T15 | 90 | 27.7 | 37.0 | 40.5 | 26.1 | 27.7 | 35.6 | 39.9 | 41.2 |
 
-¹ Typed as 62.7 in our log; the screen showed 52.7 (see [Checking the log against the photos](#checking-the-log-against-the-photos)). The CSV keeps the logged value; the correction is applied openly in `data/results.csv`.
-
-The full set, one row per probe, is in [`data/temperatures_logged.csv`](data/temperatures_logged.csv).
+¹ Typed as 62.7 in our log; the screen showed 52.7 (see [Checking the log against the photos](#checking-the-log-against-the-photos)). The table keeps the logged value; the results use the corrected one.
 
 ## Estimation of Thermal Conductivity
 
@@ -213,22 +211,6 @@ These are my own estimates. The bench documentation we had gave no sensor specif
 - **Heater power.** We measured U and I only at 100 % and assumed the power scales in proportion to the setting. Method A depends on that assumption; method B does not.
 - **Steady state.** We waited a fixed 5–10 minutes rather than watching for the readings to stop moving. For stainless and for the Ø 15 mm sample, that was probably not always enough.
 - **Reference value.** Method B needs one known conductivity. If our brass is not 110 W/m·K, every method B value in W/m·K scales with it. The ratios do not.
-
-## Files
-
-[`data/temperatures_logged.csv`](data/temperatures_logged.csv) holds the readings as logged; [`data/results.csv`](data/results.csv) holds the slopes and conductivities for both methods, with the one documented correction applied. If you open the SVG files directly in a browser, hovering over a point shows its value.
-
-```
-├── README.md
-├── data/
-│   ├── temperatures_logged.csv    72 readings as logged (one row per probe and run)
-│   └── results.csv                slopes and conductivities per run
-├── figures/
-│   ├── setup_schematic.svg        my drawing of the stack
-│   ├── temperature_profiles.svg
-│   └── conductivity_by_method.svg
-└── photos/                        our photos from the session (metadata removed)
-```
 
 ## References
 
